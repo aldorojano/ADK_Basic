@@ -84,6 +84,7 @@ After the setup is complete:
     chmod +x toolbox
     ./toolbox --tools-file "trip_tools.yaml" --port 7001
     ```
+    
 ## Deactivating the Environment
 
 When you're done, you can deactivate the virtual environment:
