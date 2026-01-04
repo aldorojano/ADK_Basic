@@ -77,6 +77,14 @@ After the setup is complete:
     adk web
     ```
 
+3. **Run the MCP server using Google Toolbox**   
+    ```
+    cd mcp_tool_box 
+    curl -O https://storage.googleapis.com/genai-toolbox/v0.24.0/darwin/arm64/toolbox
+    chmod +x toolbox
+    ./toolbox --tools-file "trip_tools.yaml" --port 7001
+    ```
+    
 ## Deactivating the Environment
 
 When you're done, you can deactivate the virtual environment:
